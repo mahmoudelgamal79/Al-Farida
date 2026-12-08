@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<SupportedOSPlatform>windows7.0</SupportedOSPlatform>
+		<UseWindowsForms>true</UseWindowsForms>
+		<Nullable>enable</Nullable>
+		<NoWarn>CA1416</NoWarn>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Remove="Assets\farida_logo.png" />
+		<None Remove="Resources\logo.jpg" />
+	</ItemGroup>
+	<ItemGroup>
+		<Content Include="Resources\logo.jpg">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<CopyToPublishDirectory>Always</CopyToPublishDirectory>
+		</Content>
+	</ItemGroup>
+	<ItemGroup>
+	  <Content Include="Assets\farida_logo.png">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	    <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+	  </Content>
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\AlFarida.Core\AlFarida.Core.csproj" />
+		<ProjectReference Include="..\AlFarida.DAL\AlFarida.DAL.csproj" />
+		<ProjectReference Include="..\AlFarida.BLL\AlFarida.BLL.csproj" />
+		<ProjectReference Include="..\AlFarida.Reports\AlFarida.Reports.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<Folder Include="Resources\icons\" />
+		<Folder Include="Resources\fonts\" />
+		<Folder Include="Resources\backgrounds\" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="ClosedXML" Version="0.105.0" />
+		<PackageReference Include="FastReport.OpenSource" Version="2026.2.3" />
+		<PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.8" />
+		<PackageReference Include="QRCoder" Version="1.8.0" />
+	</ItemGroup>
+</Project>
