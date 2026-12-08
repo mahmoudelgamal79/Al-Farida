@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7ACBB31-831B-4701-A0AE-D553F3296C87}|AlFarida.DAL\\AlFarida.DAL.csproj|d:\\privet\\alfarida.solution\\alfarida\\alfarida.dal\\alfarida.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7ACBB31-831B-4701-A0AE-D553F3296C87}|AlFarida.DAL\\AlFarida.DAL.csproj|solutionrelative:alfarida.dal\\alfarida.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4409C6-C0E8-47AC-B952-3B8E19FC9D90}|AlFarida.Core\\AlFarida.Core.csproj|d:\\privet\\alfarida.solution\\alfarida\\alfarida.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4409C6-C0E8-47AC-B952-3B8E19FC9D90}|AlFarida.Core\\AlFarida.Core.csproj|solutionrelative:alfarida.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4409C6-C0E8-47AC-B952-3B8E19FC9D90}|AlFarida.Core\\AlFarida.Core.csproj|d:\\privet\\alfarida.solution\\alfarida\\alfarida.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4409C6-C0E8-47AC-B952-3B8E19FC9D90}|AlFarida.Core\\AlFarida.Core.csproj|solutionrelative:alfarida.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B031964-29F7-47D5-91F8-05351C0FF544}|AlFarida.UI\\AlFarida.UI.csproj|d:\\privet\\alfarida.solution\\alfarida\\alfarida.ui\\controls\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B031964-29F7-47D5-91F8-05351C0FF544}|AlFarida.UI\\AlFarida.UI.csproj|solutionrelative:alfarida.ui\\controls\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B031964-29F7-47D5-91F8-05351C0FF544}|AlFarida.UI\\AlFarida.UI.csproj|d:\\privet\\alfarida.solution\\alfarida\\alfarida.ui\\controls\\cardpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B031964-29F7-47D5-91F8-05351C0FF544}|AlFarida.UI\\AlFarida.UI.csproj|solutionrelative:alfarida.ui\\controls\\cardpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlFarida.DAL.csproj",
+              "DocumentMoniker": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.DAL\\AlFarida.DAL.csproj",
+              "RelativeDocumentMoniker": "AlFarida.DAL\\AlFarida.DAL.csproj",
+              "ToolTip": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.DAL\\AlFarida.DAL.csproj",
+              "RelativeToolTip": "AlFarida.DAL\\AlFarida.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T10:07:38.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "AlFarida.DAL.csproj"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.Core\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "AlFarida.Core\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.Core\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "AlFarida.Core\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:37:05.585Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.Core\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AlFarida.Core\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.Core\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "AlFarida.Core\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:37:01.433Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductCard.cs",
+              "DocumentMoniker": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.UI\\Controls\\ProductCard.cs",
+              "RelativeDocumentMoniker": "AlFarida.UI\\Controls\\ProductCard.cs",
+              "ToolTip": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.UI\\Controls\\ProductCard.cs",
+              "RelativeToolTip": "AlFarida.UI\\Controls\\ProductCard.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:36:40.825Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardPanel.cs",
+              "DocumentMoniker": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.UI\\Controls\\CardPanel.cs",
+              "RelativeDocumentMoniker": "AlFarida.UI\\Controls\\CardPanel.cs",
+              "ToolTip": "D:\\PRIVET\\AlFarida.Solution\\AlFarida\\AlFarida.UI\\Controls\\CardPanel.cs",
+              "RelativeToolTip": "AlFarida.UI\\Controls\\CardPanel.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:36:27.012Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
